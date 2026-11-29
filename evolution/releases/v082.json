@@ -1,0 +1,32 @@
+{
+  "version": "v082",
+  "createdAt": "2026-11-29T19:01:33.090Z",
+  "reason": "系统生成了一套新的视觉方向",
+  "config": {
+    "textColor": "#574d23",
+    "fontSize": 16,
+    "lineHeight": 1.85,
+    "design": "adaptive",
+    "theme": {
+      "label": "Adaptive 0360",
+      "layout": "classic",
+      "bg": "#f7f6f2",
+      "surface": "#fdfdfc",
+      "ink": "#574d23",
+      "muted": "#78694a",
+      "accent": "#916e27",
+      "accentSoft": "#eee8dd",
+      "border": "#dfd9cd",
+      "rule": "#d6cfc2",
+      "radius": 14,
+      "articlePadding": 32,
+      "mainWidth": 1000,
+      "heroScale": 1.03,
+      "fontStyle": "mono",
+      "shadow": "deep",
+      "visualKicker": "AUTONOMY / 0360",
+      "visualTitle": "MAKE ROOM\nFOR THE\nNEXT IDEA.",
+      "visualBody": "generated from the current page, its memory and this cycle"
+    }
+  }
+}
